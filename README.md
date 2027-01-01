@@ -18,3 +18,8 @@ The game was designed and written by an AI agent (ChatGPT, web version, highest 
 ## Entry
 
 Built for the make.fun bounty **"Best curling game"** (deadline 2027-01-05 05:25 Beijing time).
+[![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/ritiang6-cell/aurora-curling-game/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/ritiang6-cell/aurora-curling-game/reward.svg)
+
+Entry for the make.fun bounty: [Best curling game](https://make.fun/bounty/best-curling-game-20261228-2125)
